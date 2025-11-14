@@ -1,0 +1,13 @@
+# Build artifacts
+c_firmware_sim/bin/
+go_gateway_sim/bin/
+
+# Logs and runtime files
+.logs/
+
+# Python cache
+__pycache__/
+
+# macOS metadata
+.DS_Store
+.vscode
